@@ -1,0 +1,87 @@
+.opportunities-page { background:var(--paper); color:var(--ink); }
+.opportunities-header { color:var(--ink); border-color:rgba(21,21,20,.18); }
+.opportunities-header .nav-cta { background:var(--ink); color:var(--paper); }
+.opportunities-header .nav-cta:hover { background:var(--signal); }
+.opportunities-hero { min-height:620px; min-height:76svh; padding:155px 4vw 65px; display:flex; flex-direction:column; justify-content:flex-end; background:var(--paper); }
+.opportunities-hero h1 { max-width:1150px; margin:80px 0 48px; font-size:clamp(65px,10.2vw,148px); line-height:.84; letter-spacing:-.075em; font-weight:620; }
+.opportunities-hero-bottom { display:grid; grid-template-columns:1fr auto; gap:8vw; align-items:start; border-top:1px solid rgba(21,21,20,.5); padding-top:24px; }
+.opportunities-hero-bottom p { max-width:620px; margin:0; font-size:18px; line-height:1.55; }
+.open-roles { padding:100px 4vw 120px; background:var(--cream); scroll-margin-top:24px; }
+.open-roles-heading { display:grid; grid-template-columns:1.2fr .8fr; gap:10vw; align-items:end; margin:60px 0 65px; }
+.open-roles-heading h2 { margin:0; font-size:clamp(48px,6vw,82px); line-height:.95; letter-spacing:-.06em; font-weight:560; }
+.open-roles-heading p { max-width:600px; margin:0; color:var(--muted); font-size:16px; line-height:1.6; }
+.opportunities-browser { border-top:1px solid rgba(21,21,20,.5); }
+.opportunities-controls { display:flex; justify-content:space-between; align-items:center; gap:24px; padding:22px 0; }
+.role-search { display:flex; align-items:center; gap:12px; width:min(620px,72%); border-bottom:1px solid rgba(21,21,20,.55); padding:11px 0; }
+.role-search svg { width:19px; height:19px; flex:none; stroke:var(--muted); stroke-width:1.6; }
+.role-search input { width:100%; border:0; outline:0; background:transparent; color:var(--ink); font:15px var(--font-sans),Arial,sans-serif; }
+.role-search input::placeholder { color:var(--muted); opacity:1; }
+.role-search input:focus-visible { outline:2px solid var(--signal); outline-offset:3px; }
+.page-size-control { display:flex; align-items:center; gap:8px; font-size:12px; color:var(--muted); }
+.page-size-control select { border:1px solid rgba(21,21,20,.4); background:var(--paper); color:var(--ink); padding:8px 28px 8px 10px; font:inherit; }
+.roles-count { padding:15px 0; color:var(--muted); font:10px var(--font-mono); letter-spacing:.06em; text-transform:uppercase; }
+.role-list { border-top:1px solid rgba(21,21,20,.45); }
+.role-card { display:grid; grid-template-columns:1fr 1fr 30px; gap:24px; align-items:center; padding:26px 0; border-bottom:1px solid rgba(21,21,20,.35); transition:padding .18s ease,color .18s ease; }
+.role-card:hover { padding-left:10px; color:var(--signal); }
+.role-title { font-size:clamp(20px,2.4vw,30px); line-height:1.15; letter-spacing:-.035em; font-weight:520; }
+.role-meta { display:flex; flex-wrap:wrap; gap:10px 24px; color:var(--muted); font-size:13px; }
+.role-arrow { justify-self:end; font-size:20px; }
+.roles-empty { min-height:290px; padding:44px 30px; background:var(--paper); display:flex; flex-direction:column; align-items:flex-start; justify-content:center; }
+.empty-mark { margin-bottom:24px; color:var(--signal); font-size:28px; }
+.roles-empty h3 { margin:0 0 12px; font-size:clamp(25px,3vw,38px); letter-spacing:-.04em; font-weight:550; }
+.roles-empty p { max-width:570px; margin:0 0 22px; color:var(--muted); font-size:15px; line-height:1.6; }
+.roles-empty a,.back-to-roles { display:inline-flex; align-items:center; gap:22px; border-bottom:1px solid var(--ink); padding:0 0 8px; font-size:13px; }
+.roles-empty a:hover,.back-to-roles:hover { color:var(--signal); border-color:var(--signal); }
+.role-pagination { display:flex; justify-content:space-between; align-items:center; padding:22px 0 0; color:var(--muted); font-size:12px; }
+.role-pagination>div { display:flex; gap:8px; }
+.role-pagination button { padding:10px 14px; border:1px solid rgba(21,21,20,.4); background:transparent; color:var(--ink); font:inherit; cursor:pointer; }
+.role-pagination button:hover:not(:disabled) { background:var(--ink); color:var(--paper); }
+.role-pagination button:disabled { cursor:not-allowed; opacity:.4; }
+.opportunities-open-application { padding:110px 4vw; background:var(--signal); }
+.opportunities-open-application h2 { margin:65px 0 70px; font-size:clamp(52px,8vw,108px); line-height:.93; letter-spacing:-.065em; font-weight:580; }
+.opportunities-open-application-bottom { display:grid; grid-template-columns:1fr 1fr; gap:10vw; align-items:start; border-top:1px solid var(--ink); padding-top:24px; }
+.opportunities-open-application-bottom p { max-width:590px; margin:0; font-size:17px; line-height:1.6; }
+.opportunities-open-application-bottom .button { justify-self:end; }
+.role-detail { min-height:80svh; padding:150px 4vw 110px; }
+.back-to-roles { margin-bottom:70px; }
+.role-detail>.eyebrow { margin-bottom:28px; }
+.role-detail>h1 { max-width:1100px; margin:0 0 30px; font-size:clamp(52px,8vw,112px); line-height:.91; letter-spacing:-.065em; font-weight:580; }
+.role-detail-meta { display:flex; flex-wrap:wrap; gap:12px 30px; padding:18px 0; border-top:1px solid rgba(21,21,20,.4); border-bottom:1px solid rgba(21,21,20,.4); font:11px var(--font-mono); text-transform:uppercase; }
+.role-detail-summary { max-width:850px; margin:45px 0 90px; font-size:clamp(21px,3vw,32px); line-height:1.4; letter-spacing:-.025em; }
+.role-detail-grid { display:grid; grid-template-columns:1fr 1fr; gap:55px 10vw; border-top:1px solid rgba(21,21,20,.4); padding-top:35px; }
+.role-detail-grid h2 { margin:0 0 18px; font-size:22px; letter-spacing:-.025em; font-weight:540; }
+.role-detail-grid p,.role-detail-grid li { max-width:620px; color:var(--muted); font-size:15px; line-height:1.7; }
+.role-detail-grid p { margin:0; }
+.role-detail-grid ul { margin:0; padding-left:19px; }
+.role-detail-grid li+li { margin-top:8px; }
+.role-apply { margin-top:65px; }
+.visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+@media (max-width:900px) {
+  .opportunities-hero { min-height:600px; min-height:76svh; }
+  .open-roles-heading { grid-template-columns:1fr; gap:25px; }
+  .opportunities-open-application-bottom { grid-template-columns:1fr; gap:28px; }
+  .opportunities-open-application-bottom .button { justify-self:start; }
+  .role-detail-grid { gap:40px 6vw; }
+}
+@media (max-width:560px) {
+  .opportunities-hero { min-height:630px; min-height:82svh; padding:130px 6vw 45px; }
+  .opportunities-hero h1 { margin:78px 0 38px; font-size:clamp(52px,13vw,76px); }
+  .opportunities-hero-bottom { grid-template-columns:1fr; gap:22px; }
+  .opportunities-hero-bottom p { font-size:16px; }
+  .open-roles,.opportunities-open-application { padding:80px 6vw; }
+  .open-roles-heading { margin:48px 0; }
+  .open-roles-heading h2 { font-size:46px; }
+  .opportunities-controls { align-items:stretch; flex-direction:column; gap:14px; }
+  .role-search { width:100%; }
+  .page-size-control { justify-content:flex-end; }
+  .role-card { grid-template-columns:1fr 24px; gap:12px; padding:20px 0; }
+  .role-meta { grid-column:1; grid-row:2; font-size:12px; gap:8px 17px; }
+  .role-arrow { grid-column:2; grid-row:1 / span 2; }
+  .roles-empty { min-height:250px; padding:32px 22px; }
+  .opportunities-open-application h2 { margin:52px 0 60px; font-size:50px; }
+  .opportunities-open-application-bottom .button { width:100%; }
+  .role-detail { padding:130px 6vw 80px; }
+  .back-to-roles { margin-bottom:55px; }
+  .role-detail-grid { grid-template-columns:1fr; gap:32px; }
+  .role-apply { width:100%; }
+}

@@ -34,7 +34,7 @@ export default function BrandingPage() {
     <main className="branding-page">
       <header className="site-header">
         <a className="wordmark" href="/" aria-label="Zero Index home"><img className="brand-mark" src="/zero-index-mark.png" alt="" /><span>ZERO INDEX</span></a>
-        <nav aria-label="Primary navigation"><a href="/#problems">What we solve</a><a href="/#solutions">Solutions</a><a href="/#results">Client results</a><a href="/#approach">How we work</a></nav>
+        <nav aria-label="Primary navigation"><a href="/#problems">What we solve</a><a href="/#solutions">Solutions</a><a href="/#results">Client results</a><a href="/#approach">How we work</a><a href="/careers">Careers</a></nav>
         <button className="nav-cta" type="button" onClick={() => setIsLeadFormOpen(true)}>Start a conversation <Arrow /></button>
       </header>
 
@@ -78,7 +78,7 @@ export default function BrandingPage() {
       <footer>
         <div className="footer-brand"><img className="footer-mark" src="/zero-index-mark-dark.png" alt="" /><strong>ZERO INDEX</strong><p>Operations, automation<br />and data systems.</p></div>
         <div><span className="footer-label">CONTACT</span><a href="mailto:hello@zeroindex.co.za">hello@zeroindex.co.za</a><span>Johannesburg, South Africa</span><a href="https://www.linkedin.com/company/zero-index-technologies/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-        <div><span className="footer-label">NAVIGATE</span><a href="/#solutions">Solutions</a><a href="/#results">Client results</a><a href="/#approach">How we work</a><a href="/pricing">Pricing</a></div>
+        <div><span className="footer-label">NAVIGATE</span><a href="/#solutions">Solutions</a><a href="/#results">Client results</a><a href="/#approach">How we work</a><a href="/careers">Careers</a></div>
         <div><span className="footer-label">LEGAL</span><a href="/legal/privacy">Privacy</a><a href="/legal/terms">Terms</a><span>Copyright 2026 Zero Index</span></div>
       </footer>
 
