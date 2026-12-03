@@ -1,96 +1,121 @@
 import type { Metadata } from "next";
 import "./appointments.css";
 
+const demoUrl = "https://zerobooker-production.zero-index-prospect-engine.workers.dev/demo";
+
 export const metadata: Metadata = {
-  title: "Clinician Appointment Booking | Zero Index",
-  description: "Give patients a simple way to book appointments online. Artemis Booking helps independent clinicians manage availability, patient bookings and follow-up.",
+  title: "Artemis Booking | Online appointments for clinicians",
+  description: "A calm, straightforward appointment booking system for independent clinicians. Let patients book online and manage your practice availability.",
   alternates: { canonical: "https://zeroindex.co.za/booking" },
 };
 
 const features = [
-  ["01", "Let patients book online", "Share a booking page with your availability, specialty and practice details. Patients can choose an open time without waiting for a call back."],
-  ["02", "Keep availability current", "Set your weekly working hours, appointment length and booking horizon. Block leave or appointments arranged outside the system."],
-  ["03", "Make changes easier", "Patients receive booking emails with a secure link to cancel or reschedule future appointments. Confirmation emails include calendar details."],
-  ["04", "Stay informed", "Get booking and cancellation notifications, plus email reminders for upcoming appointments, so the practice can plan its day."],
+  ["01", "A booking page patients can use anytime", "Share a direct link to your practice details and available appointment times. Patients can book without calling during clinic hours."],
+  ["02", "Availability that stays in your hands", "Set your regular working hours, appointment length and booking horizon. Block leave and appointments arranged outside Artemis."],
+  ["03", "Fewer booking follow-ups", "Patients receive email confirmations and reminders, with a secure link to cancel or reschedule a future appointment."],
 ];
 
 const steps = [
-  ["01", "Set up your profile", "Add your clinician details, location, working hours and appointment length."],
-  ["02", "Share your booking page", "Send patients a direct link or let them discover your practice through Find My Doc."],
-  ["03", "Manage the day", "Review appointments, update availability and block time away from your owner dashboard."],
+  ["01", "Create your practice profile", "Add your specialty, location, contact details and appointment availability."],
+  ["02", "Share your link", "Place your booking page on your website, in an email or in a message to patients."],
+  ["03", "Manage your diary", "See upcoming appointments, adjust working hours and block time away from your dashboard."],
 ];
 
-export default function CliniciansAppointmentsPage() {
+export default function BookingPage() {
   return (
-    <main className="appointments-page">
-      <header className="site-header appointments-header">
-        <a className="wordmark" href="/" aria-label="Zero Index home"><img className="brand-mark" src="/zero-index-mark.png" alt="" /><span>ZERO INDEX</span></a>
-        <nav aria-label="Primary navigation"><a href="#how-it-works">How it works</a><a href="#features">Features</a><a href="/#solutions">What we build</a><a href="/careers">Careers</a></nav>
-        <a className="nav-cta" href="mailto:hello@zeroindex.co.za?subject=Artemis%20Booking%20enquiry">Talk to our team <span aria-hidden="true">-&gt;</span></a>
+    <main className="artemis-page">
+      <header className="artemis-header">
+        <a className="artemis-brand" href="/booking" aria-label="Artemis Booking home">
+          <img src="/artemis-booking-wordmark.png" alt="Artemis Booking" />
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#for-practices">For practices</a>
+          <a href="#how-it-works">How it works</a>
+        </nav>
+        <a className="artemis-header-cta" href={demoUrl}>Explore the demo <span aria-hidden="true">-&gt;</span></a>
       </header>
 
-      <section className="appointments-hero" id="top">
-        <div className="appointments-hero-copy">
-          <div className="eyebrow"><span /> APPOINTMENT BOOKING FOR CLINICIANS</div>
-          <h1>More time for<br />the people<br />in your care.</h1>
-          <p className="appointments-lede">Artemis Booking gives independent clinicians a clear way to publish availability and helps patients book, manage and keep track of appointments online.</p>
-          <div className="appointments-actions"><a className="button button-dark" href="mailto:hello@zeroindex.co.za?subject=Artemis%20Booking%20walkthrough">Request a walkthrough <span aria-hidden="true">-&gt;</span></a><a className="text-link" href="#how-it-works">See how it works <span aria-hidden="true">-&darr;</span></a></div>
-          <div className="appointments-meta"><span>Built for independent clinicians</span><span>Designed in South Africa</span></div>
-        </div>
-
-        <div className="booking-preview" aria-label="Illustration of a patient appointment booking page">
-          <div className="preview-topbar"><span className="preview-brand"><i /> ARTEMIS BOOKING</span><span className="preview-secure">PRIVATE BOOKING</span></div>
-          <div className="preview-profile"><div className="preview-avatar">DR</div><div><span className="preview-overline">GENERAL PRACTITIONER</span><strong>Dr. Naledi Mokoena</strong><small>Johannesburg, South Africa</small></div></div>
-          <div className="preview-divider" />
-          <div className="preview-booking-head"><div><span className="preview-overline">CHOOSE A DATE</span><strong>December 2026</strong></div><span className="preview-month-arrows">{"<"} &nbsp; {">"}</span></div>
-          <div className="preview-calendar" aria-hidden="true">
-            {["M", "T", "W", "T", "F", "S", "S"].map((day, index) => <span className="preview-day-name" key={day + index}>{day}</span>)}
-            {Array.from({ length: 35 }, (_, index) => <span className={index === 18 ? "preview-date selected" : [18, 20, 23, 25, 27].includes(index) ? "preview-date available" : "preview-date"} key={index}>{index < 3 ? "" : index - 2 <= 31 ? index - 2 : ""}</span>)}
+      <section className="artemis-hero">
+        <div className="artemis-hero-copy">
+          <div className="artemis-eyebrow"><span /> ONLINE APPOINTMENTS FOR INDEPENDENT CLINICIANS</div>
+          <h1>Make time<br />for care.</h1>
+          <p className="artemis-lede">A simple appointment booking system that gives patients a clear way to book and gives you an easier way to manage your practice diary.</p>
+          <div className="artemis-hero-actions">
+            <a className="artemis-button artemis-button-primary" href={demoUrl}>Explore the demo <span aria-hidden="true">-&gt;</span></a>
+            <a className="artemis-text-link" href="#how-it-works">See how it works <span aria-hidden="true">&darr;</span></a>
           </div>
-          <div className="preview-times-label"><span className="preview-overline">AVAILABLE TIMES</span><span>Wed, 16 December</span></div>
-          <div className="preview-times"><span>09:00</span><span>10:30</span><span className="chosen-time">11:00</span><span>13:30</span></div>
-          <div className="preview-confirm"><span>Appointment time selected</span><b>Confirm booking <span aria-hidden="true">-&gt;</span></b></div>
+          <div className="artemis-hero-note"><span className="artemis-online-dot" /> A calmer way to coordinate appointments</div>
+        </div>
+
+        <div className="artemis-product-visual">
+          <div className="artemis-orbit artemis-orbit-one" />
+          <div className="artemis-orbit artemis-orbit-two" />
+          <div className="artemis-booking-card" aria-label="Illustration of Artemis patient booking">
+            <div className="artemis-card-top"><span><i /> ARTEMIS BOOKING</span><span className="artemis-secure-label"><b /> SECURE BOOKING</span></div>
+            <div className="artemis-clinician">
+              <div className="artemis-avatar">NM</div>
+              <div><span className="artemis-specialty">GENERAL PRACTITIONER</span><strong>Dr. Naledi Mokoena</strong><small>Johannesburg, South Africa</small></div>
+            </div>
+            <div className="artemis-card-rule" />
+            <div className="artemis-calendar-heading"><div><span className="artemis-specialty">SELECT A DATE</span><strong>December 2026</strong></div><span className="artemis-calendar-nav">&lt; &nbsp; &gt;</span></div>
+            <div className="artemis-calendar" aria-hidden="true">
+              {["M", "T", "W", "T", "F", "S", "S"].map((day, index) => <span className="artemis-weekday" key={day + index}>{day}</span>)}
+              {Array.from({ length: 35 }, (_, index) => <span className={index === 16 ? "artemis-date artemis-selected" : [14, 18, 21, 23, 25, 28].includes(index) ? "artemis-date artemis-available" : "artemis-date"} key={index}>{index < 1 ? "" : index <= 31 ? index : ""}</span>)}
+            </div>
+            <div className="artemis-times-heading"><span className="artemis-specialty">AVAILABLE TIMES</span><span>Wed, 16 December</span></div>
+            <div className="artemis-times"><span>09:00</span><span>10:30</span><span className="artemis-time-selected">11:00</span><span>13:30</span></div>
+            <div className="artemis-card-action"><span>Appointment time selected</span><b>Continue <span aria-hidden="true">-&gt;</span></b></div>
+          </div>
+          <div className="artemis-float-note"><span className="artemis-float-icon">&#10003;</span><span><strong>Booking confirmed</strong><small>Appointment details sent by email</small></span></div>
         </div>
       </section>
 
-      <section className="appointments-intro">
-        <div className="section-label">THE EVERYDAY CHALLENGE / 01</div>
-        <div className="appointments-intro-grid"><h2>Make booking the easy part of a busy practice.</h2><div><p>When appointments are arranged one call or message at a time, coordinating the diary can take attention away from patient care.</p><p>Artemis gives patients a direct route to available times and gives clinicians a practical place to manage their schedule.</p></div></div>
+      <div className="artemis-value-strip" aria-label="Artemis Booking at a glance">
+        <span>For independent practices</span><i />
+        <span>Patient self-booking</span><i />
+        <span>Practice-managed availability</span><i />
+        <span>Email confirmations and reminders</span>
+      </div>
+
+      <section className="artemis-features" id="features">
+        <div className="artemis-section-kicker"><span>01</span> A BETTER BOOKING FLOW</div>
+        <div className="artemis-section-heading"><h2>Less back and forth.<br />More room for care.</h2><p>Artemis brings the essentials of appointment coordination into one clear experience for clinicians and patients.</p></div>
+        <div className="artemis-feature-grid">
+          {features.map(([number, title, body]) => <article className="artemis-feature-card" key={number}><span className="artemis-feature-number">{number}</span><div className="artemis-feature-icon" aria-hidden="true">{number === "01" ? "BOOK" : number === "02" ? "HOURS" : "EMAIL"}</div><h3>{title}</h3><p>{body}</p></article>)}
+        </div>
       </section>
 
-      <section className="appointments-features" id="features">
-        <div className="section-label light">A PRACTICAL BOOKING SYSTEM / 02</div>
-        <div className="appointments-features-heading"><h2>Simple for patients.<br />Useful for clinicians.</h2><p>One connected flow for publishing availability, confirming appointments and keeping practice details up to date.</p></div>
-        <div className="appointments-feature-list">{features.map(([number, title, body]) => <article key={number}><span>{number}</span><div><h3>{title}</h3><p>{body}</p></div><b aria-hidden="true">&#8599;</b></article>)}</div>
+      <section className="artemis-workflow" id="how-it-works">
+        <div className="artemis-section-kicker"><span>02</span> UP AND RUNNING</div>
+        <div className="artemis-section-heading"><h2>Your practice,<br />ready to book.</h2><p>Set up the details patients need, publish your availability and make changes whenever your schedule does.</p></div>
+        <div className="artemis-steps">
+          {steps.map(([number, title, body]) => <article key={number}><span className="artemis-step-number">{number}</span><div className="artemis-step-line" /><h3>{title}</h3><p>{body}</p></article>)}
+        </div>
       </section>
 
-      <section className="appointments-how" id="how-it-works">
-        <div className="section-label">HOW IT WORKS / 03</div>
-        <div className="appointments-how-heading"><h2>From profile to<br />a clearer diary.</h2><p>Get the basics in place, share one direct link and manage your schedule as the practice changes.</p></div>
-        <div className="appointments-steps">{steps.map(([number, title, body]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p></article>)}</div>
-        <div className="find-doc-note"><span>OPTIONAL DISCOVERY</span><p>Clinicians can opt in to Find My Doc, a public directory where patients can search participating practices by city and specialty.</p></div>
+      <section className="artemis-practice" id="for-practices">
+        <div className="artemis-practice-art" aria-hidden="true"><div className="artemis-practice-window"><div className="artemis-window-top"><i /><i /><i /><span>YOUR PRACTICE</span></div><div className="artemis-week-row"><b>MON</b><b>TUE</b><b>WED</b><b>THU</b><b>FRI</b></div><div className="artemis-hour-row"><span>09:00</span><span>09:00</span><span>09:00</span><span>09:00</span><span>09:00</span></div><div className="artemis-hour-row"><span>17:00</span><span>17:00</span><span>17:00</span><span>17:00</span><span>17:00</span></div><div className="artemis-blocked-row"><b>Available</b><b>Available</b><b>Time off</b><b>Available</b><b>Available</b></div></div><div className="artemis-practice-caption"><span className="artemis-online-dot" /> Your schedule, in your control</div></div>
+        <div className="artemis-practice-copy"><div className="artemis-section-kicker"><span>03</span> BUILT AROUND YOUR DIARY</div><h2>Designed for the way independent clinicians work.</h2><p>Set a weekly schedule that suits your practice, block one-off time away and share your own booking page. Patients can also find participating practices through the optional Find My Doc directory.</p><ul><li>Set your working hours and appointment length</li><li>Block leave and outside appointments</li><li>Choose whether your practice appears in Find My Doc</li></ul><a className="artemis-inline-link" href={demoUrl}>Take a look at Artemis <span aria-hidden="true">-&gt;</span></a></div>
       </section>
 
-      <section className="appointments-fit">
-        <div className="section-label">MADE FOR YOUR PRACTICE / 04</div>
-        <div className="appointments-fit-grid"><h2>A better fit for independent clinicians.</h2><div><p>Artemis Booking is designed for a clinician who wants patients to self-book and needs a straightforward way to manage one practice diary.</p><ul><li>General practitioners</li><li>Psychologists and counsellors</li><li>Physiotherapists</li><li>Other independent practitioners</li></ul></div></div>
+      <section className="artemis-patient-flow">
+        <div className="artemis-patient-copy"><div className="artemis-section-kicker"><span>04</span> THE PATIENT EXPERIENCE</div><h2>A clear next step for every patient.</h2><p>Patients see the details you choose to share, select an available time and receive an email with their appointment information. They can use a secure link to manage future bookings.</p><div className="artemis-patient-points"><span><b>01</b> Choose an available time</span><span><b>02</b> Confirm appointment details</span><span><b>03</b> Manage a booking by email</span></div></div>
+        <div className="artemis-confirmation-card"><div className="artemis-confirmation-icon">&#10003;</div><span className="artemis-specialty">BOOKING CONFIRMED</span><h3>Your appointment is in the diary.</h3><p>We have sent your appointment details to your email, along with a link to manage your booking.</p><div className="artemis-confirmation-detail"><span>WITH</span><strong>Dr. Naledi Mokoena</strong></div><div className="artemis-confirmation-detail"><span>WHEN</span><strong>Wednesday, 16 December at 11:00</strong></div><a href={demoUrl}>View booking details <span aria-hidden="true">-&gt;</span></a></div>
       </section>
 
-      <section className="appointments-privacy">
-        <div className="appointments-privacy-mark" aria-hidden="true">A/</div>
-        <div><span className="section-label light">BUILT WITH CARE / 05</span><h2>Patient details deserve thoughtful handling.</h2><p>Booking details are handled through the application rather than exposed in a public directory. Practices can provide their own privacy information as part of setup. Zero Index can help you understand the product&apos;s current controls and what your practice needs to configure before launch.</p></div>
+      <section className="artemis-cta">
+        <div className="artemis-cta-label">ARTEMIS BOOKING</div>
+        <h2>Make booking<br />feel simple again.</h2>
+        <p>See how Artemis can fit the way your practice works.</p>
+        <a className="artemis-button artemis-button-light" href={demoUrl}>Explore the interactive demo <span aria-hidden="true">-&gt;</span></a>
       </section>
 
-      <section className="appointments-cta">
-        <div className="contact-label">SEE IF IT FITS YOUR PRACTICE</div><h2>Give your patients a simpler way to book.</h2>
-        <div className="appointments-cta-bottom"><p>Talk with Zero Index about Artemis Booking, your practice setup and the right next step for a pilot.</p><a className="button button-light" href="mailto:hello@zeroindex.co.za?subject=Artemis%20Booking%20enquiry">Talk to our team <span aria-hidden="true">-&gt;</span></a></div>
-      </section>
-
-      <footer>
-        <div className="footer-brand"><img className="footer-mark" src="/zero-index-mark-dark.png" alt="" /><strong>ZERO INDEX</strong><p>Operations, automation<br />and data systems.</p></div>
-        <div><span className="footer-label">CONTACT</span><a href="mailto:hello@zeroindex.co.za">hello@zeroindex.co.za</a><span>Johannesburg, South Africa</span><a href="https://www.linkedin.com/company/zero-index-technologies/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-        <div><span className="footer-label">PRODUCT</span><a href="#top">Artemis Booking</a><a href="/#solutions">Solutions</a><a href="/careers">Careers</a></div>
-        <div><span className="footer-label">LEGAL</span><a href="https://zeroindex.co.za/legal/privacy">Privacy</a><a href="https://zeroindex.co.za/legal/terms">Terms</a><span>&#169; 2026 Zero Index</span></div>
+      <footer className="artemis-footer">
+        <a href="/booking" className="artemis-footer-brand"><img src="/artemis-booking-wordmark.png" alt="Artemis Booking" /></a>
+        <p>Online appointment booking<br />for independent clinicians.</p>
+        <nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#for-practices">For practices</a><a href="https://zerobooker-production.zero-index-prospect-engine.workers.dev/privacy">Privacy</a><a href="mailto:hello@zeroindex.co.za?subject=Artemis%20Booking">Contact</a></nav>
+        <span className="artemis-footer-copy">ARTEMIS BOOKING &middot; 2026</span>
       </footer>
     </main>
   );
