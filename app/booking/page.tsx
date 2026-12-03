@@ -4,7 +4,7 @@ import "./appointments.css";
 export const metadata: Metadata = {
   title: "Clinician Appointment Booking | Zero Index",
   description: "Give patients a simple way to book appointments online. Artemis Booking helps independent clinicians manage availability, patient bookings and follow-up.",
-  alternates: { canonical: "https://zeroindex.co.za/clinicians-appointments" },
+  alternates: { canonical: "https://zeroindex.co.za/booking" },
 };
 
 const features = [
@@ -90,7 +90,7 @@ export default function CliniciansAppointmentsPage() {
         <div className="footer-brand"><img className="footer-mark" src="/zero-index-mark-dark.png" alt="" /><strong>ZERO INDEX</strong><p>Operations, automation<br />and data systems.</p></div>
         <div><span className="footer-label">CONTACT</span><a href="mailto:hello@zeroindex.co.za">hello@zeroindex.co.za</a><span>Johannesburg, South Africa</span><a href="https://www.linkedin.com/company/zero-index-technologies/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
         <div><span className="footer-label">PRODUCT</span><a href="#top">Artemis Booking</a><a href="/#solutions">Solutions</a><a href="/careers">Careers</a></div>
-        <div><span className="footer-label">LEGAL</span><a href="https://zeroindex.co.za/legal/privacy">Privacy</a><a href="https://zeroindex.co.za/legal/terms">Terms</a><span>? 2026 Zero Index</span></div>
+        <div><span className="footer-label">LEGAL</span><a href="https://zeroindex.co.za/legal/privacy">Privacy</a><a href="https://zeroindex.co.za/legal/terms">Terms</a><span>&#169; 2026 Zero Index</span></div>
       </footer>
     </main>
   );
