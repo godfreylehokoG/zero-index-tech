@@ -46,7 +46,7 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Zero Index home"><img className="brand-mark" src="/zero-index-mark.png" alt="" /><span>ZERO INDEX</span></a>
-        <nav aria-label="Primary navigation"><a href="#problems">What we solve</a><a href="#solutions">Solutions</a><a href="#results">Client results</a><a href="#approach">How we work</a><a href="/careers">Careers</a></nav>
+        <nav aria-label="Primary navigation"><a href="#problems">What we solve</a><a href="#solutions">Solutions</a><a href="/clinicians-appointments">Artemis Booking</a><a href="#results">Client results</a><a href="#approach">How we work</a><a href="/careers">Careers</a></nav>
         <button className="nav-cta" type="button" onClick={openLeadForm}>Book a review <Arrow /></button>
       </header>
 
@@ -80,7 +80,7 @@ export default function Home() {
 
       <section className="fit-section">
         <div className="section-label">WHO WE HELP / 04</div>
-        <div className="fit-layout"><h2>Built for businesses where response time matters.</h2><div className="fit-copy"><p>We work best with established service businesses handling a meaningful volume of calls, messages, bookings or applications, without an internal automation and data engineering team.</p><div className="sector-list"><span>Clinics & practices</span><span>Recruitment agencies</span><span>Property services</span><span>Training providers</span><span>Automotive services</span></div></div></div>
+        <div className="fit-layout"><h2>Built for businesses where response time matters.</h2><div className="fit-copy"><p>We work best with established service businesses handling a meaningful volume of calls, messages, bookings or applications, without an internal automation and data engineering team.</p><div className="sector-list"><a href="/clinicians-appointments">Clinics & practices <span aria-hidden="true">&#8599;</span></a><span>Recruitment agencies</span><span>Property services</span><span>Training providers</span><span>Automotive services</span></div></div></div>
       </section>
 
       <section className="results-section" id="results">
@@ -103,7 +103,7 @@ export default function Home() {
       <footer>
         <div className="footer-brand"><img className="footer-mark" src="/zero-index-mark-dark.png" alt="" /><strong>ZERO INDEX</strong><p>Operations, automation<br />and data systems.</p></div>
         <div><span className="footer-label">CONTACT</span><a href="mailto:hello@zeroindex.co.za">hello@zeroindex.co.za</a><span>Johannesburg, South Africa</span><a href="https://www.linkedin.com/company/zero-index-technologies/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-        <div><span className="footer-label">NAVIGATE</span><a href="#solutions">Solutions</a><a href="#results">Client results</a><a href="#approach">How we work</a><a href="/careers">Careers</a></div>
+        <div><span className="footer-label">NAVIGATE</span><a href="#solutions">Solutions</a><a href="/clinicians-appointments">Artemis Booking</a><a href="#results">Client results</a><a href="#approach">How we work</a><a href="/careers">Careers</a></div>
         <div><span className="footer-label">LEGAL</span><a href="https://zeroindex.co.za/legal/privacy">Privacy</a><a href="https://zeroindex.co.za/legal/terms">Terms</a><span>© 2026 Zero Index</span></div>
       </footer>
 
