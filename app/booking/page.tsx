@@ -26,7 +26,7 @@ export default function BookingPage() {
     <main className="artemis-page">
       <header className="artemis-header">
         <a className="artemis-brand" href="/booking" aria-label="Artemis Booking home">
-          <img src="/artemis-booking-wordmark.png" alt="Artemis Booking" />
+          <img src="/artemis-logo.png" alt="Artemis Booking" />
         </a>
         <nav aria-label="Main navigation">
           <a href="#features">Features</a>
@@ -112,7 +112,7 @@ export default function BookingPage() {
       </section>
 
       <footer className="artemis-footer">
-        <a href="/booking" className="artemis-footer-brand"><img src="/artemis-booking-wordmark.png" alt="Artemis Booking" /></a>
+        <a href="/booking" className="artemis-footer-brand"><img src="/artemis-logo.png" alt="Artemis Booking" /></a>
         <p>Online appointment booking<br />for independent clinicians.</p>
         <nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#for-practices">For practices</a><a href="https://zerobooker-production.zero-index-prospect-engine.workers.dev/privacy">Privacy</a><a href="mailto:hello@zeroindex.co.za?subject=Artemis%20Booking">Contact</a></nav>
         <span className="artemis-footer-copy">ARTEMIS BOOKING &middot; 2026</span>

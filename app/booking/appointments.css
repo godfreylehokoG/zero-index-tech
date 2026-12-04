@@ -16,8 +16,8 @@
 }
 .artemis-page a { color: inherit; text-decoration: none; }
 .artemis-header { position:relative; z-index:5; display:flex; height:82px; align-items:center; justify-content:space-between; gap:32px; padding:0 max(5vw,calc((100vw - 1280px)/2)); border-bottom:1px solid rgba(23,51,47,.08); background:rgba(250,252,252,.92); backdrop-filter:blur(16px); }
-.artemis-brand { display:flex; align-items:center; width:190px; flex-shrink:0; }
-.artemis-brand img { display:block; width:100%; height:auto; }
+.artemis-brand { display:flex; align-items:center; width:52px; height:52px; flex-shrink:0; }
+.artemis-brand img { display:block; width:52px; height:52px; object-fit:contain; }
 .artemis-header nav { display:flex; align-items:center; gap:34px; font-size:13px; color:#506561; }
 .artemis-header nav a,.artemis-footer nav a { transition:color .2s ease; }
 .artemis-header nav a:hover,.artemis-footer nav a:hover { color:var(--artemis-green); }
@@ -139,9 +139,9 @@
 .artemis-cta p { margin:0 0 27px; color:#c6ded7; font-size:14px; }
 .artemis-button-light { color:#155743!important; background:white; box-shadow:0 8px 24px rgba(0,0,0,.13); }
 .artemis-button-light:hover { background:#e9f4f0; }
-.artemis-footer { display:grid; grid-template-columns:180px 1fr auto; align-items:center; gap:25px; padding:28px max(5vw,calc((100vw - 1280px)/2)); border-top:1px solid #e2ebeb; background:#fbfcfc; }
-.artemis-footer-brand { display:block; width:165px; }
-.artemis-footer-brand img { display:block; width:100%; height:auto; }
+.artemis-footer { display:grid; grid-template-columns:77px 1fr auto; align-items:center; gap:25px; padding:28px max(5vw,calc((100vw - 1280px)/2)); border-top:1px solid #e2ebeb; background:#fbfcfc; }
+.artemis-footer-brand { display:block; width:52px; height:52px; }
+.artemis-footer-brand img { display:block; width:52px; height:52px; object-fit:contain; }
 .artemis-footer>p { margin:0; color:#7b8b87; font-size:9px; line-height:1.55; }
 .artemis-footer nav { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:19px; color:#687b76; font-size:9px; }
 .artemis-footer-copy { grid-column:1/-1; padding-top:18px; border-top:1px solid #e8eeee; color:#9aa7a4; font-size:7px; font-weight:650; letter-spacing:.09em; }
@@ -154,7 +154,7 @@
 }
 @media (max-width:720px) {
   .artemis-header { height:72px; gap:12px; padding:0 5vw; }
-  .artemis-brand { width:150px; }
+  .artemis-brand { width:52px; }
   .artemis-header nav { display:none; }
   .artemis-header-cta { gap:10px; padding:10px 12px; font-size:10px; }
   .artemis-hero { grid-template-columns:1fr; min-height:auto; gap:35px; padding:75px 7vw 74px; }
@@ -191,11 +191,11 @@
   .artemis-cta { padding:78px 7vw; }
   .artemis-cta h2 { font-size:52px; }
   .artemis-footer { grid-template-columns:1fr 1fr; gap:17px; padding:24px 7vw; }
-  .artemis-footer-brand { width:145px; }
+  .artemis-footer-brand { width:52px; }
   .artemis-footer nav { grid-column:1/-1; justify-content:flex-start; gap:14px; }
 }
 @media (max-width:390px) {
-  .artemis-brand { width:125px; }
+  .artemis-brand { width:52px; }
   .artemis-header-cta { font-size:9px; }
   .artemis-booking-card { padding:19px 15px 15px; }
   .artemis-date { width:25px; height:25px; }
