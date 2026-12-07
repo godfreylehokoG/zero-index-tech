@@ -5,14 +5,14 @@ const demoUrl = "https://zerobooker-production.zero-index-prospect-engine.worker
 
 export const metadata: Metadata = {
   title: "Artemis Booking | Online appointments for clinicians",
-  description: "A calm, straightforward appointment booking system for independent clinicians. Let patients book online and manage your practice availability.",
+  description: "Let patients book appointments online, even after hours. Reduce routine scheduling calls and see when your practice is busiest with Artemis Booking.",
   alternates: { canonical: "https://zeroindex.co.za/booking" },
 };
 
 const features = [
-  ["01", "A booking page patients can use anytime", "Share a direct link to your practice details and available appointment times. Patients can book without calling during clinic hours."],
-  ["02", "Availability that stays in your hands", "Set your regular working hours, appointment length and booking horizon. Block leave and appointments arranged outside Artemis."],
-  ["03", "Fewer booking follow-ups", "Patients receive email confirmations and reminders, with a secure link to cancel or reschedule a future appointment."],
+  ["01", "Accept bookings after hours", "Give patients a direct way to see available times and book, even when your practice is closed."],
+  ["02", "Spend less time arranging appointments", "Patients choose from your available times online, cutting down on routine calls and messages to schedule a visit."],
+  ["03", "Understand your booking patterns", "Review historical bookings, returning patients and busier weekdays to get a clearer picture of how your practice is used."],
   ["04", "WhatsApp appointment updates (Planned)", "WhatsApp confirmations and reminders, with simple options for patients to manage or reschedule their appointments, are planned."],
   ["05", "Talk-to-book voice assistant (Planned)", "Patients will be able to ask what times are available on a certain date and book by talking with a voice-first assistant."],
 ];
@@ -41,14 +41,14 @@ export default function BookingPage() {
 
       <section className="artemis-hero">
         <div className="artemis-hero-copy">
-          <div className="artemis-eyebrow"><span /> ONLINE APPOINTMENTS FOR INDEPENDENT CLINICIANS</div>
-          <h1>Make time<br />for care.</h1>
-          <p className="artemis-lede">A simple appointment booking system that gives patients a clear way to book and gives you an easier way to manage your practice diary.</p>
+          <div className="artemis-eyebrow"><span /> LESS TIME ON SCHEDULING. MORE TIME FOR PATIENTS.</div>
+          <h1>Patients can book<br />after hours.</h1>
+          <p className="artemis-lede">Give patients a direct way to choose an available appointment, even when your practice is closed. Spend less of your day answering routine calls and messages just to arrange a time.</p>
           <div className="artemis-hero-actions">
             <a className="artemis-button artemis-button-primary" href={demoUrl}>Explore the demo <span aria-hidden="true">-&gt;</span></a>
             <a className="artemis-text-link" href="#how-it-works">See how it works <span aria-hidden="true">&darr;</span></a>
           </div>
-          <div className="artemis-hero-note"><span className="artemis-online-dot" /> A calmer way to coordinate appointments</div>
+          <div className="artemis-hero-note"><span className="artemis-online-dot" /> Your booking page stays open when your practice is closed</div>
         </div>
 
         <div className="artemis-product-visual">
@@ -75,15 +75,15 @@ export default function BookingPage() {
       </section>
 
       <div className="artemis-value-strip" aria-label="Artemis Booking at a glance">
-        <span>For independent practices</span><i />
-        <span>Patient self-booking</span><i />
-        <span>Practice-managed availability</span><i />
-        <span>Email confirmations and reminders</span>
+        <span>Bookings after hours</span><i />
+        <span>Fewer scheduling calls</span><i />
+        <span>Your diary stays in your control</span><i />
+        <span>Historical booking insights</span>
       </div>
 
       <section className="artemis-features" id="features">
-        <div className="artemis-section-kicker"><span>01</span> A BETTER BOOKING FLOW</div>
-        <div className="artemis-section-heading"><h2>Less back and forth.<br />More room for care.</h2><p>Artemis brings the essentials of appointment coordination into one clear experience for clinicians and patients.</p></div>
+        <div className="artemis-section-kicker"><span>01</span> MORE TIME FOR PATIENTS</div>
+        <div className="artemis-section-heading"><h2>Less time coordinating.<br />More time for care.</h2><p>Let patients handle routine appointment booking online, then use a clear view of your booking history to understand the rhythm of your practice.</p></div>
         <div className="artemis-feature-grid">
           {features.map(([number, title, body]) => <article className="artemis-feature-card" key={number}><span className="artemis-feature-number">{number}</span><div className="artemis-feature-icon" aria-hidden="true">{number === "01" ? "BOOK" : number === "02" ? "HOURS" : number === "03" ? "EMAIL" : number === "04" ? "WA" : "VOICE"}</div><h3>{title}</h3><p>{body}</p></article>)}
         </div>
@@ -109,8 +109,8 @@ export default function BookingPage() {
 
       <section className="artemis-cta">
         <div className="artemis-cta-label">ARTEMIS BOOKING</div>
-        <h2>Make booking<br />feel simple again.</h2>
-        <p>See how Artemis can fit the way your practice works.</p>
+        <h2>Give patients a way<br />to book anytime.</h2>
+        <p>See how Artemis can reduce routine scheduling work and help you understand your practice's booking patterns.</p>
         <a className="artemis-button artemis-button-light" href={demoUrl}>Explore the interactive demo <span aria-hidden="true">-&gt;</span></a>
       </section>
 
