@@ -13,6 +13,8 @@ const features = [
   ["01", "A booking page patients can use anytime", "Share a direct link to your practice details and available appointment times. Patients can book without calling during clinic hours."],
   ["02", "Availability that stays in your hands", "Set your regular working hours, appointment length and booking horizon. Block leave and appointments arranged outside Artemis."],
   ["03", "Fewer booking follow-ups", "Patients receive email confirmations and reminders, with a secure link to cancel or reschedule a future appointment."],
+  ["04", "WhatsApp appointment updates (Planned)", "WhatsApp confirmations and reminders, with simple options for patients to manage or reschedule their appointments, are planned."],
+  ["05", "Talk-to-book voice assistant (Planned)", "Patients will be able to ask what times are available on a certain date and book by talking with a voice-first assistant."],
 ];
 
 const steps = [
@@ -83,7 +85,7 @@ export default function BookingPage() {
         <div className="artemis-section-kicker"><span>01</span> A BETTER BOOKING FLOW</div>
         <div className="artemis-section-heading"><h2>Less back and forth.<br />More room for care.</h2><p>Artemis brings the essentials of appointment coordination into one clear experience for clinicians and patients.</p></div>
         <div className="artemis-feature-grid">
-          {features.map(([number, title, body]) => <article className="artemis-feature-card" key={number}><span className="artemis-feature-number">{number}</span><div className="artemis-feature-icon" aria-hidden="true">{number === "01" ? "BOOK" : number === "02" ? "HOURS" : "EMAIL"}</div><h3>{title}</h3><p>{body}</p></article>)}
+          {features.map(([number, title, body]) => <article className="artemis-feature-card" key={number}><span className="artemis-feature-number">{number}</span><div className="artemis-feature-icon" aria-hidden="true">{number === "01" ? "BOOK" : number === "02" ? "HOURS" : number === "03" ? "EMAIL" : number === "04" ? "WA" : "VOICE"}</div><h3>{title}</h3><p>{body}</p></article>)}
         </div>
       </section>
 
@@ -116,7 +118,7 @@ export default function BookingPage() {
         <a href="/booking" className="artemis-footer-brand" aria-label="Artemis Booking home"><img src="/artemis-logo.png" alt="" /><span className="artemis-brand-name">Artemis Booking</span></a>
         <p>Online appointment booking<br />for independent clinicians.</p>
         <nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#for-practices">For practices</a><a href="https://zerobooker-production.zero-index-prospect-engine.workers.dev/privacy">Privacy</a><a href="mailto:hello@zeroindex.co.za?subject=Artemis%20Booking">Contact</a></nav>
-        <span className="artemis-footer-copy">ARTEMIS BOOKING &middot; 2026</span>
+        <span className="artemis-footer-copy">A Product by Zero Index &middot; 2026</span>
       </footer>
     </main>
   );
