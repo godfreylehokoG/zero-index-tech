@@ -85,7 +85,7 @@ export default function BookingPage() {
         <div className="artemis-section-kicker"><span>01</span> MORE TIME FOR PATIENTS</div>
         <div className="artemis-section-heading"><h2>Less time coordinating.<br />More time for care.</h2><p>Let patients handle routine appointment booking online, then use a clear view of your booking history to understand the rhythm of your practice.</p></div>
         <div className="artemis-feature-grid">
-          {features.map(([number, title, body]) => <article className="artemis-feature-card" key={number}><span className="artemis-feature-number">{number}</span><div className="artemis-feature-icon" aria-hidden="true">{number === "01" ? "BOOK" : number === "02" ? "HOURS" : number === "03" ? "EMAIL" : number === "04" ? "WA" : "VOICE"}</div><h3>{title}</h3><p>{body}</p></article>)}
+          {features.map(([number, title, body]) => <article className="artemis-feature-card" key={number}><span className="artemis-feature-number">{number}</span><div className="artemis-feature-icon" aria-hidden="true">{number === "04" ? <img src="/whatsapp-logo-green.svg" alt="" /> : number === "01" ? "BOOK" : number === "02" ? "HOURS" : number === "03" ? "EMAIL" : "VOICE"}</div><h3>{title}</h3><p>{body}</p></article>)}
         </div>
       </section>
 

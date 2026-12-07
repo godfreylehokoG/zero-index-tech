@@ -101,6 +101,7 @@
 .artemis-feature-card { position:relative; min-height:280px; padding:24px 25px 27px; border:1px solid #dce7e7; border-radius:14px; background:linear-gradient(155deg,#fff 35%,#f5f9fa); box-shadow:0 6px 18px rgba(36,75,71,.035); }
 .artemis-feature-number { color:#70a69a; font-size:10px; font-weight:700; }
 .artemis-feature-icon { display:grid; width:40px; height:40px; margin:28px 0 23px; place-items:center; border-radius:12px; color:#16745f; background:#e4f2ef; font-size:19px; }
+.artemis-feature-icon img { display:block; width:27px; height:27px; object-fit:contain; }
 .artemis-feature-card h3 { max-width:280px; margin:0 0 11px; color:#234139; font-size:18px; font-weight:620; letter-spacing:-.025em; }
 .artemis-feature-card p { max-width:330px; margin:0; color:#6b7e79; font-size:12px; line-height:1.65; }
 .artemis-workflow { background:#eaf2f4; }
