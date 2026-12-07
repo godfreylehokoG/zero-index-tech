@@ -118,7 +118,7 @@ export default function BookingPage() {
         <a href="/booking" className="artemis-footer-brand" aria-label="Artemis Booking home"><img src="/artemis-logo.png" alt="" /><span className="artemis-brand-name">Artemis Booking</span></a>
         <p>Online appointment booking<br />for independent clinicians.</p>
         <nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#for-practices">For practices</a><a href="https://zerobooker-production.zero-index-prospect-engine.workers.dev/privacy">Privacy</a><a href="mailto:hello@zeroindex.co.za?subject=Artemis%20Booking">Contact</a></nav>
-        <span className="artemis-footer-copy">A Product by Zero Index &middot; 2026</span>
+        <a className="artemis-footer-copy" href="https://zeroindex.co.za">A Product by Zero Index &middot; 2026</a>
       </footer>
     </main>
   );
