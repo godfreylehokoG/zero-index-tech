@@ -41,14 +41,14 @@ export default function BookingPage() {
 
       <section className="artemis-hero">
         <div className="artemis-hero-copy">
-          <div className="artemis-eyebrow"><span /> LESS TIME ON SCHEDULING. MORE TIME FOR PATIENTS.</div>
+          <div className="artemis-eyebrow">LESS TIME ON SCHEDULING. MORE TIME FOR PATIENTS.</div>
           <h1>Patients can book<br />after hours.</h1>
           <p className="artemis-lede">Give patients a direct way to choose an available appointment, even when your practice is closed. Spend less of your day answering routine calls and messages just to arrange a time.</p>
           <div className="artemis-hero-actions">
             <a className="artemis-button artemis-button-primary" href={demoUrl}>Explore the demo <span aria-hidden="true">-&gt;</span></a>
             <a className="artemis-text-link" href="#how-it-works">See how it works <span aria-hidden="true">&darr;</span></a>
           </div>
-          <div className="artemis-hero-note"><span className="artemis-online-dot" /> Your booking page stays open when your practice is closed</div>
+          <div className="artemis-hero-note">Your booking page stays open when your practice is closed</div>
         </div>
 
         <div className="artemis-product-visual">
